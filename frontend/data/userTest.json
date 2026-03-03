@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u1",
+    "name": "Sophia Chen",
+    "avatar": "/avatars/sophia.jpg",
+    "status": "offline",
+    "lastSeen": "1m"
+  },
+  {
+    "id": "u2",
+    "name": "William Taylor",
+    "avatar": "/avatars/william.jpg",
+    "status": "offline",
+    "lastSeen": "4m"
+  },
+  {
+    "id": "u3",
+    "name": "Benjamin Lee",
+    "avatar": "/avatars/benjamin.jpg",
+    "status": "online",
+    "lastSeen": "now"
+  },
+  {
+    "id": "u4",
+    "name": "Burak Orkmez",
+    "avatar": "/avatars/burak.jpg",
+    "status": "online",
+    "lastSeen": "5m"
+  }
+]

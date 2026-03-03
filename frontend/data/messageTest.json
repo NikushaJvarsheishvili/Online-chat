@@ -1,0 +1,23 @@
+[
+  {
+    "id": "m1",
+    "chatId": "c_u1_u0",
+    "senderId": "u1",
+    "text": "whats upp?",
+    "createdAt": "2026-03-03T12:30:00.000Z"
+  },
+  {
+    "id": "m2",
+    "chatId": "c_u1_u0",
+    "senderId": "u0",
+    "text": "once again",
+    "createdAt": "2026-03-03T12:31:00.000Z"
+  },
+  {
+    "id": "m3",
+    "chatId": "c_u3_u0",
+    "senderId": "u3",
+    "text": "Dsadadsa",
+    "createdAt": "2026-03-03T12:28:00.000Z"
+  }
+]

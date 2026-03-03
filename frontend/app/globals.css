@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+html,
+body {
+  height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@layer utilities {
+  .mobile-slide-in {
+    animation: slideInRight 220ms ease-out both;
+  }
+
+  .mobile-slide-in-left {
+    animation: slideInLeft 220ms ease-out both;
+  }
+
+  @media (min-width: 768px) {
+    .mobile-slide-in,
+    .mobile-slide-in-left {
+      animation: none;
+    }
+  }
+
+  .orange-gradient {
+    @apply bg-gradient-to-br from-[#FF8C1A] via-[#FF7A00] to-[#E65C00];
+  }
+}
+
+body {
+  background-color: #0f1724;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff8c1a, #e65c00);
+  border-radius: 20px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ffa733, #d94f00);
+}
+
+.custom-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #ff7a00 transparent;
+}
